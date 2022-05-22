@@ -1,1 +1,3 @@
-Pentru a descarca direct folosesti comanda `git clone https://github.com/RomaniaSupport/DataBaseMedEnergyLife.git`
+Pentru a descarca direct folosesti comanda `git clone https://github.com/RomaniaSupport/DataBaseMedEnergyLife.git`.
+Dupa ce este descarcat complet va fi nevoie sa creati un fisier numit `.env` in care va trebui sa se afle `TOKEN=tokenul tau`.
+Dupa ce salvezi va fi nevoie sa mergi in directorul unde s-a instalat si sa folosesti comanda `npm i`.(Daca intampini erori sterger fisierele `package-lock.json` si `package.json` apoi foloseste comanda `npm init` urmata de o `tona de enter`)
