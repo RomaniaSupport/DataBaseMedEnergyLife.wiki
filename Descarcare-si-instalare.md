@@ -1,0 +1,1 @@
+Pentru a descarca direct folosesti comanda `git clone https://github.com/RomaniaSupport/DataBaseMedEnergyLife.git`
